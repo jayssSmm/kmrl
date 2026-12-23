@@ -1,0 +1,118 @@
+KMRL TRAIN INDUCTION PLANNING - FINDINGS INDEX
+================================================
+
+Purpose
+-------
+This index points to the research findings, evidence, data gaps, and data
+request information prepared for the KMRL train induction planning project.
+Read the research reports before using any value as an operational fact.
+
+MAIN FINDINGS
+-------------
+
+1. research/research_findings.md
+   Detailed findings across the research areas:
+   - Fleet and rolling-stock specifications
+   - Fitness, safety, signalling and telecom
+   - Maintenance schedules and maintenance systems
+   - Mileage and component wear
+   - Branding and advertising
+   - Cleaning
+   - Depot, inspection bays, stabling and shunting
+   - Operations and fleet availability
+   Source IDs in square brackets link to research/source_registry.csv.
+
+2. research/source_registry.csv
+   Source-by-source evidence index:
+   - Parameter supported
+   - Source name and original URL
+   - Publication date, when established
+   - Relevant information
+   - Confidence and verification status
+
+3. research/data_gaps.md
+   List of requested KMRL data not found in reviewed public sources, including
+   train IDs, per-train fitness and maintenance history, mileage, current
+   depot layout, cleaning capacity, branding assignments, and actual service
+   availability.
+
+4. reports/data_availability.md
+   Parameter-by-parameter availability classification:
+   - Publicly available
+   - Requires KMRL permission
+   - Can be derived from other data
+   - Must be simulated
+
+5. reports/kmrl_data_request.md
+   Three-car versus four-car claim comparison and practical planner-data
+   request table. Includes why each input is needed, likely record owner
+   (guesses are marked), suitable evidence formats, and whether simulation is
+   suitable for an MVP.
+
+PROJECT STATEMENT
+-----------------
+
+SIH25081.md
+   Local project-plan copy describing the proposed workflow and required
+   planner input domains. The four-car quote is separately attributed in
+   reports/kmrl_data_request.md to the third-party SIH archive and is marked
+   unverified against the official SIH portal.
+
+PUBLIC SOURCE DOCUMENTS
+-----------------------
+
+raw/public_documents/kmrl_project_webpage.html
+   KMRL project-page train names and headline specifications.
+
+raw/public_documents/kmrl_phase1_dpr.pdf
+   August 2011 DPR. Historical design assumptions, mileage planning inputs,
+   and conceptual depot layout; not confirmation of current as-built details.
+
+raw/public_documents/kmrl_phase1_eia_executive_summary.pdf
+   August 2014 EIA executive summary with historical Muttom depot and
+   environmental context.
+
+raw/public_documents/kmrl_annual_report_2024-25.pdf
+   KMRL Annual Report disclosures for FY 2024-25, including system-level
+   operational, electrical-clearance, inventory, and technology information.
+
+raw/public_documents/kmrl_sattva_2024-25_page3.html
+   KMRL O&M Sustainability Report page 3; management summary of train
+   operations and systems.
+
+raw/public_documents/kmrl_sattva_2024-25_page7.html
+   KMRL O&M Sustainability Report page 7; reported operating metrics and
+   safety/training activity.
+
+raw/public_documents/kmrl_tender_index_2526-0313.html
+   KMRL public tender listing for rolling-stock maintenance tender
+   reference 2526-0313-TEND.
+
+raw/public_documents/kmrl_rolling_stock_maintenance_tender_2526-0313_copy.pdf
+   Third-party-hosted copy of the tender, with stated fleet configuration,
+   maintenance periodicities, shunting, work scope, and cleaning frequencies.
+   The copy has not been authenticated as an official-hosted original.
+
+raw/public_documents/alstom_kochi_metropolis_design_release_2015.html
+   Alstom's 4 September 2015 supplier description of the Kochi train design.
+
+raw/public_documents/kmrl_advertising_webpage.html
+   KMRL commercial page describing advertising opportunities.
+
+raw/public_documents/media4growth_kochi_train_branding_2023.html
+   Secondary industry-media report on train-branding rights; not the executed
+   KMRL contract.
+
+IMPORTANT CAVEATS
+-----------------
+
+- The three-car versus four-car statement conflict remains unresolved.
+- The SIH archive copy has not been verified against the official SIH portal;
+  its publication date was not stated in the supplied text.
+- The maintenance tender PDF is hosted by a third party.
+- DPR depot and mileage details are historical design/planning assumptions.
+- Aggregate operating reports do not provide train-by-train availability.
+- Do not invent train IDs, certificates, maintenance records, operational
+  history, or safety status.
+- Simulated values are for clearly labeled offline prototype scenarios only;
+  do not use them to claim a train is safe, fit, cleared, or available.
